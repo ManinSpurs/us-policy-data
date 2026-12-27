@@ -1,0 +1,16 @@
+# Keep local study files and Stata output off GitHub.
+01_raw/
+02_code/
+03_data/
+04_checks/
+05_results/
+logs/
+*.dta
+*.csv
+*.xlsx
+*.zip
+*.smcl
+*.log
+*.tmp
+.DS_Store
+~$*

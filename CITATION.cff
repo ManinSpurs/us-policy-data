@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this entry for the Stata scripts and guides. Each folder lists a separate citation for the source data."
+title: "U.S. public policy data for Stata. Cleaning scripts and bilingual guides"
+authors:
+  - family-names: "Eo"
+    given-names: "Taeseon"
+type: software
+date-released: 2026-12-27
+url: "https://github.com/ManinSpurs/us-policy-data"
+repository-code: "https://github.com/ManinSpurs/us-policy-data"
